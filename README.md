@@ -1,4 +1,4 @@
-# CMPUT 301 : Lab 5 - Firestore
+# CMPUT 301 : Lab 6 - JavaDoc and JUnit
 
 ## Student Details
 
